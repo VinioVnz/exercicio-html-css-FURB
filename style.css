@@ -1,0 +1,18 @@
+header{
+    width: 100%;
+    font-size: larger;
+    background-color: lightblue;
+}
+ul{
+    display: flex;
+    gap: 40px;
+}
+table {
+    border-collapse: collapse;
+    width: 400px;
+  }
+
+  td {
+    border: 2px solid black;
+    height: 30px;
+  }
